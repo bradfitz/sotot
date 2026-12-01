@@ -1,9 +1,8 @@
 // Package domainwatch is the shared core of the sotot sources that watch
 // the domains in a registrar account (cmd/sotot-gandi, cmd/sotot-porkbun,
-// cmd/sotot-101domain):
-// listing the account's domains, checking each one's expiry with its
-// registry by RDAP or whois, deciding what needs attention, and
-// publishing it.
+// cmd/sotot-101domain): listing the account's domains, checking each
+// one's expiry with its registry by RDAP or whois, deciding what needs
+// attention, and publishing it.
 //
 // A registrar-specific command implements Registrar and calls Main.
 package domainwatch
