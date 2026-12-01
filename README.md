@@ -13,7 +13,7 @@ inbound ports. Sources can live anywhere, with their own credentials.
 | --- | --- |
 | [`cmd/sotot`](cmd/sotot) | the daemon: source listeners, state, dashboard (TCP or tsnet) |
 | [`cmd/sotot-cast`](cmd/sotot-cast) | shows the dashboard on a Chromecast |
-| [`cmd/sotot-gandi`](cmd/sotot-gandi), [`cmd/sotot-porkbun`](cmd/sotot-porkbun) | sources: domain expiries at those registrars |
+| [`cmd/sotot-gandi`](cmd/sotot-gandi), [`cmd/sotot-porkbun`](cmd/sotot-porkbun), [`cmd/sotot-101domain`](cmd/sotot-101domain) | sources: domain expiries at those registrars |
 | [`cmd/sotot-gmail`](cmd/sotot-gmail) | source: Gmail threads with a label |
 | [`cmd/sotot-demo-live`](cmd/sotot-demo-live), [`cmd/sotot-demo-periodic`](cmd/sotot-demo-periodic) | fake sources for testing |
 | [`source`](source) | Go client for writing sources |
